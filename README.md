@@ -59,7 +59,7 @@ python -m ioc_hunter enrich out/iocs.json --feed samples/intel_feed.csv --online
 `samples/reports/grey_cedar_report.txt` is a made-up intrusion report (exposed RDP, then a
 PowerShell download cradle, then ransomware preparation). Its IPs come from the RFC 5737
 documentation ranges and its domains use the reserved `.example` / `.test` TLDs. It is the same story
-as the sibling project [soc-alert-triage](../soc-alert-triage). It also contains traps: file
+as the sibling project [soc-alert-triage](https://github.com/satzgits/soc-alert-triage). It also contains traps: file
 names, a version number, a private IP and links to MITRE and Microsoft.
 
 ```
@@ -123,7 +123,7 @@ I checked the suite by deliberately breaking the code in 12 places (for example 
 
 ## Next steps
 
-- Generate Sigma rules from the indicators so [soc-alert-triage](../soc-alert-triage) can alert on them.
+- Generate Sigma rules from the indicators so [soc-alert-triage](https://github.com/satzgits/soc-alert-triage) can alert on them.
 - Read STIX/TAXII feeds as input, not just CSV.
 - Extract IPv6, Bitcoin addresses, registry keys and file paths.
 - Score indicators with the Pyramid of Pain: hashes and IPs are cheap for an attacker to change,
