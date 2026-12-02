@@ -1,0 +1,2 @@
+# ioc-hunter itself uses only the Python standard library; this is for the tests.
+pytest>=8.0

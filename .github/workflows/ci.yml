@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install test runner
+        run: pip install -r requirements.txt
+      - name: Tests (no network access needed)
+        run: python -m pytest -q
+      - name: Demo - extract, enrich, hunt, export the sample report
+        run: |
+          python -m ioc_hunter extract samples/reports/grey_cedar_report.txt -o out/iocs.json
+          python -m ioc_hunter enrich out/iocs.json --feed samples/intel_feed.csv
+          set +e
+          python -m ioc_hunter hunt out/iocs.json samples/logs --year 2026 -o out/hits.csv
+          code=$?
+          set -e
+          test "$code" -eq 2   # 2 = indicators found in the logs (expected for the sample)
+          python -m ioc_hunter export out/iocs.json --format stix -o out/bundle.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ioc-hunter-demo-py${{ matrix.python-version }}
+          path: out/

@@ -1,0 +1,39 @@
+GREY CEDAR: FROM EXPOSED RDP TO RANSOMWARE IN 40 MINUTES
+Fictional training report. Every name, address, domain and hash in it is made up.
+Published: 30 November 2026
+
+Summary
+Grey Cedar is an intrusion set that gets in through internet-exposed Remote Desktop, moves
+fast, and prepares for ransomware within the first hour. This report lists the indicators
+from one intrusion so defenders can block them and search their own logs.
+
+Initial access
+The actor first scanned the victim's website from 203[.]0[.]113[.]45 with sqlmap, then
+password-sprayed RDP (T1110.003) from the same address and logged in as a finance user
+(T1133). In other intrusions the group exploited CVE-2023-4966 on unpatched appliances.
+
+Execution and tooling
+An encoded PowerShell download cradle (T1059.001) fetched hxxp://update-check[.]example/a[.]ps1
+and certutil (T1105) then downloaded hxxp://update-check[.]example/payload[.]exe, saving it as
+C:\Users\Public\svchost.exe. The domain update-check[.]example resolved to 192.0.2[.]66.
+
+  payload.exe   SHA256 0c0e93557899ba001997d4ea450e38c836716f568c77dac9868c5cb39b2d1b31
+                MD5    63eb968d370bea9ba6d63aed176e7532
+  a.ps1         SHA1   52742c6b8741b722e8275e9f262dee8c2ee37a35
+
+Persistence and credential access
+The actor created a local administrator (T1136.001), added a scheduled task (T1053.005) and
+dumped LSASS memory with comsvcs.dll (T1003.001). The fake svchost.exe beaconed every 60
+seconds to cdn.telemetry-sync[.]test (198.51.100[.]77) over HTTPS.
+
+Impact
+From the finance workstation (10.0.10.57) the actor moved to the file server, deleted the
+volume shadow copies (T1490) and cleared the Security event log (T1070.001).
+
+Related phishing
+A related case used invoice emails from billing[@]invoice-portal[.]test with a macro-enabled
+attachment. Tools seen: sqlmap version 1.8.4.2, certutil from Windows build 10.0.19045.
+
+References
+- hxxps://attack[.]mitre[.]org/techniques/T1490/
+- https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/vssadmin

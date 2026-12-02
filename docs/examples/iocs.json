@@ -1,0 +1,298 @@
+[
+  {
+    "type": "ipv4",
+    "value": "10.0.10.57",
+    "internal": true,
+    "count": 1,
+    "context": "1.100.77) over hxxpS. Impact From the finance workstation (10.0.10.57) the actor moved to the file server, deleted the volume sha",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "unknown",
+    "enrichment": {}
+  },
+  {
+    "type": "ipv4",
+    "value": "192.0.2.66",
+    "internal": false,
+    "count": 1,
+    "context": "ic\\svchost.exe. The domain update-check.example resolved to 192.0.2.66. payload.exe SHA256 0c0e93557899ba001997d4ea450e38c836",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "suspicious",
+    "enrichment": {
+      "local_feed": {
+        "verdict": "suspicious",
+        "summary": "Community blocklist: confidence 40, tags hosting"
+      }
+    }
+  },
+  {
+    "type": "ipv4",
+    "value": "198.51.100.77",
+    "internal": false,
+    "count": 1,
+    "context": "t.exe beaconed every 60 seconds to cdn.telemetry-sync.test (198.51.100.77) over hxxpS. Impact From the finance workstation (10.0.10.",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "unknown",
+    "enrichment": {}
+  },
+  {
+    "type": "ipv4",
+    "value": "203.0.113.45",
+    "internal": false,
+    "count": 1,
+    "context": "al access The actor first scanned the victim's website from 203.0.113.45 with sqlmap, then password-sprayed RDP (T1110.003) from the",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "malicious",
+    "enrichment": {
+      "local_feed": {
+        "verdict": "malicious",
+        "summary": "Example ISAC feed: confidence 90, tags bruteforce;rdp"
+      }
+    }
+  },
+  {
+    "type": "domain",
+    "value": "cdn.telemetry-sync.test",
+    "internal": false,
+    "count": 1,
+    "context": "003.001). The fake svchost.exe beaconed every 60 seconds to cdn.telemetry-sync.test (198.51.100.77) over hxxpS. Impact From the finance workst",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "malicious",
+    "enrichment": {
+      "local_feed": {
+        "verdict": "malicious",
+        "summary": "Example ISAC feed: confidence 85, tags c2"
+      }
+    }
+  },
+  {
+    "type": "domain",
+    "value": "invoice-portal.test",
+    "internal": false,
+    "count": 1,
+    "context": ". Related phishing A related case used invoice emails from billing@invoice-portal.test with a macro-enabled attachment. Tools seen: sqlmap version",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "unknown",
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
+    "value": "update-check.example",
+    "internal": false,
+    "count": 3,
+    "context": "g An encoded PowerShell download cradle (T1059.001) fetched hxxp://update-check.example/a.ps1 and certutil (T1105) then downloaded hxxp://update-check.ex",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "unknown",
+    "enrichment": {}
+  },
+  {
+    "type": "url",
+    "value": "http://update-check.example/a.ps1",
+    "internal": false,
+    "count": 1,
+    "context": "g An encoded PowerShell download cradle (T1059.001) fetched hxxp://update-check.example/a.ps1 and certutil (T1105) then downloaded hxxp://update-check.ex",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "unknown",
+    "enrichment": {}
+  },
+  {
+    "type": "url",
+    "value": "http://update-check.example/payload.exe",
+    "internal": false,
+    "count": 1,
+    "context": "te-check.example/a.ps1 and certutil (T1105) then downloaded hxxp://update-check.example/payload.exe, saving it as C:\\Users\\Public\\svchost.exe. The domain update",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "unknown",
+    "enrichment": {}
+  },
+  {
+    "type": "email",
+    "value": "billing@invoice-portal.test",
+    "internal": false,
+    "count": 1,
+    "context": ". Related phishing A related case used invoice emails from billing@invoice-portal.test with a macro-enabled attachment. Tools seen: sqlmap version",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "unknown",
+    "enrichment": {}
+  },
+  {
+    "type": "sha256",
+    "value": "0c0e93557899ba001997d4ea450e38c836716f568c77dac9868c5cb39b2d1b31",
+    "internal": false,
+    "count": 1,
+    "context": "eck.example resolved to 192.0.2.66. payload.exe SHA256 0c0e93557899ba001997d4ea450e38c836716f568c77dac9868c5cb39b2d1b31 MD5 63eb968d370bea9ba6d63aed176e7532 a",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "malicious",
+    "enrichment": {
+      "local_feed": {
+        "verdict": "malicious",
+        "summary": "Internal sandbox: confidence 95, tags loader"
+      }
+    }
+  },
+  {
+    "type": "sha1",
+    "value": "52742c6b8741b722e8275e9f262dee8c2ee37a35",
+    "internal": false,
+    "count": 1,
+    "context": "63eb968d370bea9ba6d63aed176e7532 a.ps1 SHA1 52742c6b8741b722e8275e9f262dee8c2ee37a35 Persistence and credential access The actor created a loca",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "unknown",
+    "enrichment": {}
+  },
+  {
+    "type": "md5",
+    "value": "63eb968d370bea9ba6d63aed176e7532",
+    "internal": false,
+    "count": 1,
+    "context": "38c836716f568c77dac9868c5cb39b2d1b31 MD5 63eb968d370bea9ba6d63aed176e7532 a.ps1 SHA1 52742c6b8741b722e8275e9f262dee8c2ee3",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "unknown",
+    "enrichment": {}
+  },
+  {
+    "type": "cve",
+    "value": "CVE-2023-4966",
+    "internal": false,
+    "count": 1,
+    "context": "nance user (T1133). In other intrusions the group exploited CVE-2023-4966 on unpatched appliances. Execution and tooling An encoded",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "unknown",
+    "enrichment": {}
+  },
+  {
+    "type": "attack_technique",
+    "value": "T1003.001",
+    "internal": false,
+    "count": 1,
+    "context": "task (T1053.005) and dumped LSASS memory with comsvcs.dll (T1003.001). The fake svchost.exe beaconed every 60 seconds to cdn.tel",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "unknown",
+    "enrichment": {}
+  },
+  {
+    "type": "attack_technique",
+    "value": "T1053.005",
+    "internal": false,
+    "count": 1,
+    "context": "a local administrator (T1136.001), added a scheduled task (T1053.005) and dumped LSASS memory with comsvcs.dll (T1003.001). The",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "unknown",
+    "enrichment": {}
+  },
+  {
+    "type": "attack_technique",
+    "value": "T1059.001",
+    "internal": false,
+    "count": 1,
+    "context": "xecution and tooling An encoded PowerShell download cradle (T1059.001) fetched hxxp://update-check.example/a.ps1 and certutil (T1",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "unknown",
+    "enrichment": {}
+  },
+  {
+    "type": "attack_technique",
+    "value": "T1070.001",
+    "internal": false,
+    "count": 1,
+    "context": "e shadow copies (T1490) and cleared the Security event log (T1070.001). Related phishing A related case used invoice emails from",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "unknown",
+    "enrichment": {}
+  },
+  {
+    "type": "attack_technique",
+    "value": "T1105",
+    "internal": false,
+    "count": 1,
+    "context": "01) fetched hxxp://update-check.example/a.ps1 and certutil (T1105) then downloaded hxxp://update-check.example/payload.exe, s",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "unknown",
+    "enrichment": {}
+  },
+  {
+    "type": "attack_technique",
+    "value": "T1110.003",
+    "internal": false,
+    "count": 1,
+    "context": "e from 203.0.113.45 with sqlmap, then password-sprayed RDP (T1110.003) from the same address and logged in as a finance user (T11",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "unknown",
+    "enrichment": {}
+  },
+  {
+    "type": "attack_technique",
+    "value": "T1133",
+    "internal": false,
+    "count": 1,
+    "context": "003) from the same address and logged in as a finance user (T1133). In other intrusions the group exploited CVE-2023-4966 on",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "unknown",
+    "enrichment": {}
+  },
+  {
+    "type": "attack_technique",
+    "value": "T1136.001",
+    "internal": false,
+    "count": 1,
+    "context": "credential access The actor created a local administrator (T1136.001), added a scheduled task (T1053.005) and dumped LSASS memor",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "unknown",
+    "enrichment": {}
+  },
+  {
+    "type": "attack_technique",
+    "value": "T1490",
+    "internal": false,
+    "count": 1,
+    "context": "moved to the file server, deleted the volume shadow copies (T1490) and cleared the Security event log (T1070.001). Related p",
+    "sources": [
+      "grey_cedar_report.txt"
+    ],
+    "verdict": "unknown",
+    "enrichment": {}
+  }
+]

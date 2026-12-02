@@ -1,0 +1,6 @@
+type,value,source,confidence,tags,first_seen
+ipv4,203.0.113.45,Example ISAC feed,90,bruteforce;rdp,2026-11-20
+domain,telemetry-sync.test,Example ISAC feed,85,c2,2026-11-25
+sha256,0c0e93557899ba001997d4ea450e38c836716f568c77dac9868c5cb39b2d1b31,Internal sandbox,95,loader,2026-11-28
+ipv4,192.0.2.66,Community blocklist,40,hosting,2026-10-01
+domain,cdn-files.example,Example ISAC feed,80,phishing,2026-11-01

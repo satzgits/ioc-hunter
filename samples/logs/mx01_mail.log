@@ -1,0 +1,5 @@
+Nov 27 09:12:44 mx01 postfix/smtpd[2211]: 4F1A2C: client=mail.invoice-portal.test[192.0.2.140]
+Nov 27 09:12:45 mx01 postfix/cleanup[2212]: 4F1A2C: message-id=<7c1d9e@invoice-portal.test>
+Nov 27 09:12:45 mx01 postfix/qmgr[1100]: 4F1A2C: from=<billing@invoice-portal.test>, size=48211, nrcpt=1 (queue active)
+Nov 27 09:12:46 mx01 postfix/lmtp[2213]: 4F1A2C: to=<a.sharma@corp.example>, status=sent
+Nov 27 09:20:01 mx01 postfix/qmgr[1100]: 5B2E11: from=<newsletter@shop.example.org>, size=9123, nrcpt=1

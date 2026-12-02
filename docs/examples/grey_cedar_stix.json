@@ -1,0 +1,371 @@
+{
+  "type": "bundle",
+  "id": "bundle--f51c9519-6ed4-4b42-8cbf-0810027e184a",
+  "objects": [
+    {
+      "type": "indicator",
+      "id": "indicator--ac79b433-2c01-419f-a26e-d9f630e6ccc5",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "ipv4: 192[.]0[.]2[.]66",
+      "pattern": "[ipv4-addr:value = '192.0.2.66']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T18:53:07.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "description": "ic\\svchost.exe. The domain update-check.example resolved to 192.0.2.66. payload.exe SHA256 0c0e93557899ba001997d4ea450e38c836"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--6f5427b5-8389-4d8c-a6a7-36331311a8f0",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "ipv4: 198[.]51[.]100[.]77",
+      "pattern": "[ipv4-addr:value = '198.51.100.77']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T18:53:07.000Z",
+      "indicator_types": [
+        "unknown"
+      ],
+      "description": "t.exe beaconed every 60 seconds to cdn.telemetry-sync.test (198.51.100.77) over hxxpS. Impact From the finance workstation (10.0.10."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--a579c0ca-dcbf-4e03-928d-6069c42b1688",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "ipv4: 203[.]0[.]113[.]45",
+      "pattern": "[ipv4-addr:value = '203.0.113.45']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T18:53:07.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "description": "al access The actor first scanned the victim's website from 203.0.113.45 with sqlmap, then password-sprayed RDP (T1110.003) from the"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--0015f70c-c46e-423c-8703-7825cefcf1e8",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "domain: cdn[.]telemetry-sync[.]test",
+      "pattern": "[domain-name:value = 'cdn.telemetry-sync.test']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T18:53:07.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "description": "003.001). The fake svchost.exe beaconed every 60 seconds to cdn.telemetry-sync.test (198.51.100.77) over hxxpS. Impact From the finance workst"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--e27de682-bdca-4d3c-b93c-f788bcf1fcba",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "domain: invoice-portal[.]test",
+      "pattern": "[domain-name:value = 'invoice-portal.test']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T18:53:07.000Z",
+      "indicator_types": [
+        "unknown"
+      ],
+      "description": ". Related phishing A related case used invoice emails from billing@invoice-portal.test with a macro-enabled attachment. Tools seen: sqlmap version"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--7ebb6fd4-7073-48e5-b465-ee5a1d96c20b",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "domain: update-check[.]example",
+      "pattern": "[domain-name:value = 'update-check.example']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T18:53:07.000Z",
+      "indicator_types": [
+        "unknown"
+      ],
+      "description": "g An encoded PowerShell download cradle (T1059.001) fetched hxxp://update-check.example/a.ps1 and certutil (T1105) then downloaded hxxp://update-check.ex"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--1cd6f80c-2078-4c46-913b-788366cb5496",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "url: hxxp://update-check[.]example/a.ps1",
+      "pattern": "[url:value = 'http://update-check.example/a.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T18:53:07.000Z",
+      "indicator_types": [
+        "unknown"
+      ],
+      "description": "g An encoded PowerShell download cradle (T1059.001) fetched hxxp://update-check.example/a.ps1 and certutil (T1105) then downloaded hxxp://update-check.ex"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--5671eb2c-b613-4cd9-b0af-53bcacd323c9",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "url: hxxp://update-check[.]example/payload.exe",
+      "pattern": "[url:value = 'http://update-check.example/payload.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T18:53:07.000Z",
+      "indicator_types": [
+        "unknown"
+      ],
+      "description": "te-check.example/a.ps1 and certutil (T1105) then downloaded hxxp://update-check.example/payload.exe, saving it as C:\\Users\\Public\\svchost.exe. The domain update"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--f5662591-fd46-453f-99c8-15d09c77267f",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "email: billing[@]invoice-portal[.]test",
+      "pattern": "[email-addr:value = 'billing@invoice-portal.test']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T18:53:07.000Z",
+      "indicator_types": [
+        "unknown"
+      ],
+      "description": ". Related phishing A related case used invoice emails from billing@invoice-portal.test with a macro-enabled attachment. Tools seen: sqlmap version"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--bdc60043-9135-4331-afb0-33fc52c56104",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "sha256: 0c0e93557899ba001997d4ea450e38c836716f568c77dac9868c5cb39b2d1b31",
+      "pattern": "[file:hashes.'SHA-256' = '0c0e93557899ba001997d4ea450e38c836716f568c77dac9868c5cb39b2d1b31']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T18:53:07.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "description": "eck.example resolved to 192.0.2.66. payload.exe SHA256 0c0e93557899ba001997d4ea450e38c836716f568c77dac9868c5cb39b2d1b31 MD5 63eb968d370bea9ba6d63aed176e7532 a"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--e2d5d442-e99b-414b-8f0b-9903c9d937de",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "sha1: 52742c6b8741b722e8275e9f262dee8c2ee37a35",
+      "pattern": "[file:hashes.'SHA-1' = '52742c6b8741b722e8275e9f262dee8c2ee37a35']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T18:53:07.000Z",
+      "indicator_types": [
+        "unknown"
+      ],
+      "description": "63eb968d370bea9ba6d63aed176e7532 a.ps1 SHA1 52742c6b8741b722e8275e9f262dee8c2ee37a35 Persistence and credential access The actor created a loca"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--c04b9662-3779-418d-9240-12f6fb04c51c",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "md5: 63eb968d370bea9ba6d63aed176e7532",
+      "pattern": "[file:hashes.MD5 = '63eb968d370bea9ba6d63aed176e7532']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T18:53:07.000Z",
+      "indicator_types": [
+        "unknown"
+      ],
+      "description": "38c836716f568c77dac9868c5cb39b2d1b31 MD5 63eb968d370bea9ba6d63aed176e7532 a.ps1 SHA1 52742c6b8741b722e8275e9f262dee8c2ee3"
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--b2a9ed4e-095c-4739-b98b-3993a23e3987",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "CVE-2023-4966",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2023-4966"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--e672c777-d40e-4826-9f8c-a628821e844c",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "T1003.001",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1003.001",
+          "url": "https://attack.mitre.org/techniques/T1003/001/"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--10e1cef8-4396-4759-8d03-7694742aaa89",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "T1053.005",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1053.005",
+          "url": "https://attack.mitre.org/techniques/T1053/005/"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--dcf7eeef-b6a5-4e64-823c-3daced40ef16",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "T1059.001",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1059.001",
+          "url": "https://attack.mitre.org/techniques/T1059/001/"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--b70bab4f-416a-45fd-b3aa-af4f2238aa3e",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "T1070.001",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1070.001",
+          "url": "https://attack.mitre.org/techniques/T1070/001/"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--ef98304d-fe42-4936-8bc9-034f4239d216",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "T1105",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1105",
+          "url": "https://attack.mitre.org/techniques/T1105/"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--2cfd03a4-b65d-49a0-84a9-e64d035f81c2",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "T1110.003",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1110.003",
+          "url": "https://attack.mitre.org/techniques/T1110/003/"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--8602cc1d-e8c9-4819-9520-51135033bcb3",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "T1133",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1133",
+          "url": "https://attack.mitre.org/techniques/T1133/"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--9521e206-1e83-4b05-a0f3-322cfb9da327",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "T1136.001",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1136.001",
+          "url": "https://attack.mitre.org/techniques/T1136/001/"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--9e23819c-841f-4688-b702-2023b4aa8cdf",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "T1490",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1490",
+          "url": "https://attack.mitre.org/techniques/T1490/"
+        }
+      ]
+    },
+    {
+      "type": "report",
+      "id": "report--e2fcbba8-c761-45d5-b2f5-1d231d285f7e",
+      "spec_version": "2.1",
+      "created": "2026-12-02T18:53:07.000Z",
+      "modified": "2026-12-02T18:53:07.000Z",
+      "name": "Grey Cedar (fictional)",
+      "published": "2026-12-02T18:53:07.000Z",
+      "report_types": [
+        "threat-report"
+      ],
+      "object_refs": [
+        "indicator--ac79b433-2c01-419f-a26e-d9f630e6ccc5",
+        "indicator--6f5427b5-8389-4d8c-a6a7-36331311a8f0",
+        "indicator--a579c0ca-dcbf-4e03-928d-6069c42b1688",
+        "indicator--0015f70c-c46e-423c-8703-7825cefcf1e8",
+        "indicator--e27de682-bdca-4d3c-b93c-f788bcf1fcba",
+        "indicator--7ebb6fd4-7073-48e5-b465-ee5a1d96c20b",
+        "indicator--1cd6f80c-2078-4c46-913b-788366cb5496",
+        "indicator--5671eb2c-b613-4cd9-b0af-53bcacd323c9",
+        "indicator--f5662591-fd46-453f-99c8-15d09c77267f",
+        "indicator--bdc60043-9135-4331-afb0-33fc52c56104",
+        "indicator--e2d5d442-e99b-414b-8f0b-9903c9d937de",
+        "indicator--c04b9662-3779-418d-9240-12f6fb04c51c",
+        "vulnerability--b2a9ed4e-095c-4739-b98b-3993a23e3987",
+        "attack-pattern--e672c777-d40e-4826-9f8c-a628821e844c",
+        "attack-pattern--10e1cef8-4396-4759-8d03-7694742aaa89",
+        "attack-pattern--dcf7eeef-b6a5-4e64-823c-3daced40ef16",
+        "attack-pattern--b70bab4f-416a-45fd-b3aa-af4f2238aa3e",
+        "attack-pattern--ef98304d-fe42-4936-8bc9-034f4239d216",
+        "attack-pattern--2cfd03a4-b65d-49a0-84a9-e64d035f81c2",
+        "attack-pattern--8602cc1d-e8c9-4819-9520-51135033bcb3",
+        "attack-pattern--9521e206-1e83-4b05-a0f3-322cfb9da327",
+        "attack-pattern--9e23819c-841f-4688-b702-2023b4aa8cdf"
+      ]
+    }
+  ]
+}
